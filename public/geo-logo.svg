@@ -1,0 +1,60 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="58%"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#f5f4ed"/></radialGradient>
+    <linearGradient id="green" x1="160" y1="80" x2="356" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#438f35"/><stop offset="1" stop-color="#17672e"/></linearGradient>
+    <linearGradient id="earth" x1="160" y1="150" x2="352" y2="338" gradientUnits="userSpaceOnUse"><stop stop-color="#13a8d4"/><stop offset="1" stop-color="#056a99"/></linearGradient>
+    <linearGradient id="sea" x1="100" y1="330" x2="400" y2="455" gradientUnits="userSpaceOnUse"><stop stop-color="#24c5e2"/><stop offset=".5" stop-color="#087ca9"/><stop offset="1" stop-color="#075276"/></linearGradient>
+    <clipPath id="earthClip"><circle cx="256" cy="232" r="94"/></clipPath>
+    <clipPath id="seaClip"><path d="M70 338C144 300 194 329 256 358c67 31 119 26 186-13v119H70V338Z"/></clipPath>
+    <path id="leftText" d="M92 416A190 190 0 0 0 223 485"/>
+    <path id="rightText" d="M289 485A190 190 0 0 0 420 416"/>
+  </defs>
+
+  <circle cx="256" cy="256" r="250" fill="url(#bg)"/>
+
+  <!-- Three bold recycling arrows -->
+  <path d="M112 250C94 197 111 137 159 101c22-17 47-28 73-31l-9 44 51-13-17-72c-73 6-137 42-177 99-35 49-45 108-30 163l62-41Z" fill="url(#green)"/>
+  <path d="M283 70c50 9 96 37 126 79 17 24 27 51 31 79l-44-10 12 52 72-18c-7-73-42-137-99-177-30-21-64-36-99-43l1 38Z" fill="url(#green)"/>
+  <path d="M444 291c-2 51-24 101-62 137-21 20-47 35-73 45l9-43-52 12 17 71c73-8 137-42 177-99 25-35 39-76 43-118l-59-5Z" fill="url(#green)"/>
+
+  <!-- White arrow separators and symbols -->
+  <path d="M159 101c24-18 48-28 73-31l-9 44 51-13-17-72" stroke="#fffefa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".95"/>
+  <path d="M239 65c28 2 55 10 79 23l-35 21 46 27 31-63" stroke="#fffefa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".95"/>
+  <path d="M300 473c-27 4-54 2-79-4l30-27-47-26-27 65" stroke="#fffefa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".95"/>
+
+  <!-- Earth -->
+  <circle cx="256" cy="232" r="100" fill="#075477" opacity=".2"/>
+  <circle cx="256" cy="232" r="94" fill="url(#earth)"/>
+  <g clip-path="url(#earthClip)">
+    <path d="M175 170c17-24 39-35 61-39l26 18-8 26-31 11-9 27-35-4-17-19 13-20Z" fill="#a1d934"/>
+    <path d="M284 142l35 5 25 29-16 22 8 29-31 14-25-22 11-30-20-21 13-26Z" fill="#a1d934"/>
+    <path d="M205 235l30 4 18 34-20 36-25-8-7-29-22-15 26-22Z" fill="#a1d934"/>
+    <path d="M289 256l42-18 36 25-18 38-31 8-18 31-26-17 7-35-23-15 31-17Z" fill="#a1d934"/>
+    <path d="M155 220c51 28 105 32 163 22 34-6 62 1 94 19" stroke="#7dd3fc" stroke-width="4" opacity=".25"/>
+  </g>
+  <circle cx="256" cy="232" r="94" stroke="#c8f1ff" stroke-width="4" opacity=".7"/>
+
+  <!-- Ocean and waves -->
+  <path d="M70 338C144 300 194 329 256 358c67 31 119 26 186-13v119H70V338Z" fill="url(#sea)"/>
+  <path d="M70 340c74-37 124-10 186 19 67 31 119 26 186-13" stroke="#e8fbff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M74 373c71-36 121-9 182 18 66 30 117 25 182-13" stroke="#25d4ef" stroke-width="14" opacity=".75"/>
+  <path d="M75 404c63-32 112-7 174 19 67 28 129 21 188-11v37H75v-45Z" fill="#075477" opacity=".75"/>
+
+  <!-- Coral, turtle and fish silhouettes -->
+  <g clip-path="url(#seaClip)" fill="#064967">
+    <path d="M102 449v-55h8v32l14-24 7 5-17 29 19-14 5 7-28 20v20h-8Z"/>
+    <path d="M144 457v-42h8v24l12-18 7 5-14 21 16-9 4 7-25 16v15h-8Z"/>
+    <path d="M383 455v-49h8v30l14-25 7 5-17 30 18-12 5 7-27 20v13h-8Z"/>
+    <ellipse cx="221" cy="423" rx="31" ry="18"/><circle cx="252" cy="417" r="10"/><path d="M194 414l-18-16 5 25-5 24 18-15Zm37 3 18-14-5 22 5 17-17-13Z"/>
+    <path d="M282 405c-17-12-37-9-48 4 12 13 31 15 48 5l22-13v31l-22-14Z"/>
+    <path d="M346 438c-14-10-29-8-38 3 10 11 25 12 38 4l16-11v24l-16-11Z"/>
+    <path d="M306 456c-7-5-16-4-21 2 5 6 13 7 21 2l9-6v13l-9-6Z"/>
+    <circle cx="175" cy="394" r="5" fill="#8de4ef"/>
+    <circle cx="328" cy="421" r="4" fill="#8de4ef"/>
+  </g>
+
+  <!-- Slogan -->
+  <text fill="#12575a" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1"><textPath href="#leftText" startOffset="2%">Recycle Today</textPath></text>
+  <text fill="#12575a" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing=".5"><textPath href="#rightText" startOffset="2%">Greener Tomorrow</textPath></text>
+  <text x="256" y="493" text-anchor="middle" fill="#12575a" font-family="Arial, sans-serif" font-size="19" font-weight="700">Healthier Oceans</text>
+</svg>
